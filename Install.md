@@ -6,6 +6,9 @@ Download source code
 
 > git submodule update
 
+Note: In order to run the project locally, you need to have [Docker](https://docs.docker.com/install/) installed in your local machine.
+
+
 Run
 
 > docker-compose up
