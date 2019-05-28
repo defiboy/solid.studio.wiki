@@ -5,3 +5,7 @@ Download source code
 > git submodule init
 
 > git submodule update
+
+Run
+
+> docker-compose up
