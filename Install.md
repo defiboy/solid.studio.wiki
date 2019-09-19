@@ -4,7 +4,7 @@ Download source code
 
 > git submodule init
 
-> git submodule update
+> git submodule update --remote
 
 Note: In order to run the project locally, you need to have [Docker](https://docs.docker.com/install/) installed in your local machine.
 
