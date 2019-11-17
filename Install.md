@@ -1,6 +1,6 @@
 Download source code
 
-> git clone https://github.com/solid-studio/solid.studio.git
+> git clone https://github.com/Machinalabs/solid.studio.git
 
 > git submodule init
 
@@ -11,3 +11,19 @@ Note: In order to run the project locally, you need to have [Docker](https://doc
 Run
 
 > docker-compose up
+
+Or
+
+> cd solid.server
+
+> npm install
+
+> npm run dev
+
+and 
+
+> cd solid.web
+
+> npm install
+
+> npm start
